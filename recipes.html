@@ -1,0 +1,47 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>PantrySelect - Recipes</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>PantrySelect</h1>
+        <p>Discover your next meal!</p>
+    </header>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="recipes.html">Recipes</a>
+    </nav>
+
+    <main>
+        <h2>Recommended Recipes</h2>
+        <p>Choose a recipe to start cooking!</p>
+
+        <label for="category">Filter by meal:</label>
+
+        <select id="category">
+            <option>All Recipes</option>
+            <option>Breakfast</option>
+            <option>Lunch</option>
+            <option>Dinner</option>
+        </select>
+
+        <p><label><input type="checkbox" id="favorites-only"> Show favorites only</label></p>
+        <div class="recipe-list" id="recipe-list"></div>
+
+    </main>
+
+    <footer>
+        <p>PantrySelect © 2026</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

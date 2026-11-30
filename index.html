@@ -1,0 +1,54 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>PantrySelect - Home</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>PantrySelect</h1>
+        <p>Find recipes using ingredients you already have!</p>
+    </header>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="recipes.html">Recipes</a>
+    </nav>
+
+    <main>
+        <h2>What's in your pantry?</h2>
+        <p>Select the ingredients you have available.</p>
+
+        <div class="ingredients" id="ingredient-list">
+            <label><input type="checkbox"> Chicken</label>
+            <label><input type="checkbox"> Rice</label>
+            <label><input type="checkbox"> Eggs</label>
+            <label><input type="checkbox"> Potatoes</label>
+            <label><input type="checkbox"> Pasta</label>
+            <label><input type="checkbox"> Vegetables</label>
+        </div>
+
+        <h3>Add another ingredient</h3>
+
+        <input id="custom-ingredient" type="text" placeholder="Enter ingredient" aria-label="Custom ingredient">
+        <button id="add-ingredient" class="button" type="button">Add Ingredient</button>
+
+        <p>
+            <a href="recipes.html" class="button" id="find-recipes">
+                Find Recipes
+            </a>
+        </p>
+    </main>
+
+    <footer>
+        <p>PantrySelect © 2026</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
